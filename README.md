@@ -36,6 +36,3 @@ Arquitectura completa para gestión de soporte técnico.
 [![Email](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:alekeycastillo1@gmail.com)
 
 ---
-
-## 📊 Estadísticas
-![Estadísticas de Alexander](https://github-readme-stats.vercel.app/api?username=alexandercastillo123&show_icons=true&theme=tokyonight)
